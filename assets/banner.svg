@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Joanna Santos, desenvolvedora Front-end e Mobile</title>
+<desc id="d">Nome e cargo ao lado de uma janela de código em Dart que descreve o perfil.</desc>
+<style>
+.s{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,'SF Mono',Menlo,monospace;font-size:19px;fill:#E9E4F5;white-space:pre}
+.k{fill:#FF8FA3}.c{fill:#FFD08A}.g{fill:#9BE3C4}.n{fill:#7F769C}
+.cur{animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+</style>
+<rect width="1200" height="400" rx="18" fill="#1B1630"/>
+<g class="s">
+<text x="64" y="112" font-size="24" fill="#FF8FA3">Olá, eu sou a</text>
+<text x="61" y="184" font-size="68" font-weight="700" fill="#FFFFFF">Joanna Santos</text>
+<text x="64" y="236" font-size="28" font-weight="600" fill="#CFC4F2">Desenvolvedora Front-end &amp; Mobile</text>
+<text x="64" y="290" font-size="21" fill="#A99FC7">Unindo design e código para criar</text>
+<text x="64" y="319" font-size="21" fill="#A99FC7">experiências digitais.</text>
+</g>
+<rect x="636" y="48" width="510" height="304" rx="12" fill="#120E22" stroke="#3A3159" stroke-width="1.5"/>
+<path d="M636 88h510" stroke="#3A3159" stroke-width="1.5"/>
+<circle cx="660" cy="68" r="6" fill="#FF8FA3"/><circle cx="680" cy="68" r="6" fill="#FFD08A"/><circle cx="700" cy="68" r="6" fill="#9BE3C4"/>
+<text x="891" y="74" text-anchor="middle" class="m n" style="font-size:16px;fill:#7F769C">joanna.dart</text>
+<g class="m">
+<text x="664" y="126" xml:space="preserve"><tspan class="k">class</tspan> <tspan class="c">Joanna</tspan> <tspan class="k">extends</tspan> <tspan class="c">Developer</tspan> {</text>
+<text x="664" y="158" xml:space="preserve">  <tspan class="k">final</tspan> cidade = <tspan class="g">'São Paulo'</tspan>;</text>
+<text x="664" y="190" xml:space="preserve">  <tspan class="k">final</tspan> empresa = <tspan class="g">'MOOVPAY'</tspan>;</text>
+<text x="664" y="222" xml:space="preserve">  <tspan class="k">final</tspan> mobile = [<tspan class="g">'Flutter'</tspan>, <tspan class="g">'Dart'</tspan>];</text>
+<text x="664" y="254" xml:space="preserve">  <tspan class="k">final</tspan> web = [<tspan class="g">'HTML'</tspan>, <tspan class="g">'CSS'</tspan>, <tspan class="g">'JS'</tspan>];</text>
+<text x="664" y="286" xml:space="preserve">  <tspan class="k">final</tspan> design = <tspan class="g">'Figma'</tspan>;</text>
+<text x="664" y="318">}</text>
+</g>
+<rect class="cur" x="680" y="302" width="10" height="20" fill="#FF8FA3"/>
+</svg>
