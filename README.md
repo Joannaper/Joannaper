@@ -36,7 +36,7 @@ Também uso Flexbox, Grid, design responsivo e desenvolvimento assistido por IA.
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Joannaper/jornada-viagens">✈️ Jornada Viagens</a></h3>
-<p>Site de agência de viagens com menu mobile e layouts para celular, tablet e desktop.</p>
+<p>Cabeçalho responsivo para site de agência de viagens, com menu mobile e layouts para celular, tablet e desktop.</p>
 <p><code>HTML</code> <code>CSS</code> <code>Responsivo</code></p>
 <p><a href="https://github.com/Joannaper/jornada-viagens">Ver código</a></p>
 </td>
@@ -44,7 +44,7 @@ Também uso Flexbox, Grid, design responsivo e desenvolvimento assistido por IA.
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Joannaper/tecboard">💜 Tecboard</a></h3>
-<p>Página de eventos de tecnologia com foco em SEO: meta tags, Open Graph e Google Search Console.</p>
+<p>Landing page de um app de monitoramento de sistemas, com foco em SEO: meta tags, Open Graph e Google Search Console.</p>
 <p><code>HTML</code> <code>CSS</code> <code>SEO</code></p>
 <p><a href="https://joannaper.github.io/tecboard/"><b>Ver site</b></a> · <a href="https://github.com/Joannaper/tecboard">Ver código</a></p>
 </td>
