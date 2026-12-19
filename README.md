@@ -28,17 +28,11 @@ Também uso Flexbox, Grid, design responsivo e desenvolvimento assistido por IA.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/Joannaper/Green-Pantry">🌱 Green Pantry</a></h3>
 <p>Site acadêmico sobre redução do desperdício de alimentos, com receitas, dicas e dados.</p>
 <p><code>HTML</code> <code>CSS</code> <code>Responsivo</code></p>
 <p><a href="https://green-pantry.vercel.app"><b>Ver site</b></a> · <a href="https://github.com/Joannaper/Green-Pantry">Ver código</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Joannaper/jornada-viagens">✈️ Jornada Viagens</a></h3>
-<p>Cabeçalho responsivo para site de agência de viagens, com menu mobile e layouts para celular, tablet e desktop.</p>
-<p><code>HTML</code> <code>CSS</code> <code>Responsivo</code></p>
-<p><a href="https://github.com/Joannaper/jornada-viagens">Ver código</a></p>
 </td>
 </tr>
 <tr>
