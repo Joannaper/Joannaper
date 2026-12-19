@@ -46,7 +46,7 @@ Também uso Flexbox, Grid, design responsivo e desenvolvimento assistido por IA.
 <h3><a href="https://github.com/Joannaper/numero-secreto">🎲 Número Secreto</a></h3>
 <p>Jogo de adivinhação em JavaScript puro.</p>
 <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
-<p><a href="https://github.com/Joannaper/numero-secreto">Ver código</a></p>
+<p><a href="https://joannaper.github.io/numero-secreto/"><b>Ver site</b></a> · <a href="https://github.com/Joannaper/numero-secreto">Ver código</a></p>
 </td>
 </tr>
 </table>
